@@ -1,0 +1,7 @@
+.env
+.git
+.gitignore
+uploads/food/*
+!uploads/food/.gitkeep
+uploads/docs/*
+!uploads/docs/.gitkeep
